@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Sakura Hearts — Visual Novel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="game" aria-label="Sakura Hearts visual novel">
+    <div class="sky"><div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div></div>
+    <div class="sakura s1">✿</div><div class="sakura s2">✿</div><div class="sakura s3">✿</div><div class="sakura s4">✿</div>
+
+    <header class="topbar">
+      <button id="back" class="icon-button" aria-label="Voltar">‹</button>
+      <div class="brand"><span>桜</span> SAKURA HEARTS</div>
+      <button id="sound" class="icon-button" aria-label="Som">♪</button>
+    </header>
+
+    <section class="stage">
+      <div class="scene-label" id="sceneLabel">Tarde de Primavera</div>
+      <div class="characters" id="characters"></div>
+
+      <div class="dialogue-wrap">
+        <div class="nameplate" id="nameplate">Ren Akari</div>
+        <article class="dialogue" id="dialogue">
+          <p id="dialogueText"></p>
+          <button id="next" class="next-button" aria-label="Continuar">▼</button>
+        </article>
+      </div>
+      <div class="choices" id="choices"></div>
+    </section>
+
+    <footer class="status">
+      <div><span class="heart">♥</span> AFETO</div>
+      <div class="meters" id="meters"></div>
+    </footer>
+
+    <section class="menu-screen" id="menu">
+      <div class="menu-mark">桜</div>
+      <h1>SAKURA<br><em>HEARTS</em></h1>
+      <p>Uma primavera para escolher seu coração.</p>
+      <button id="start" class="primary">INICIAR HISTÓRIA</button>
+      <button id="continue" class="secondary">CONTINUAR</button>
+    </section>
+
+    <section class="ending hidden" id="ending">
+      <div class="ending-card">
+        <div id="endingKicker" class="ending-kicker">FINAL ESPECIAL</div>
+        <h2 id="endingTitle"></h2>
+        <p id="endingText"></p>
+        <button id="restart" class="primary">JOGAR NOVAMENTE</button>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
